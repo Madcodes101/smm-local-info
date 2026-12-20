@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+:root{font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;color:#163835;background:#f8f9f4;--green:#05634f;--rule:#cedbd2}
+body,h1,h2,p{margin:0}
+body{border-top:5px solid #0a6b54}
+header,main,footer{width:min(1100px,89%);margin:auto}
+header,footer,nav,.name{display:flex;align-items:center;justify-content:space-between;gap:1.3rem;flex-wrap:wrap}
+header{padding:1.4rem 0;border-bottom:1px solid var(--rule)}
+a{color:var(--green);text-underline-offset:.22em;overflow-wrap:anywhere}
+a:hover,a:focus-visible{color:#7a3600}
+nav a,.name{text-decoration:none;font-weight:620;font-size:.93rem}
+nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
+.name{gap:.6rem;color:#153c35;font-size:1.2rem;font-weight:750;letter-spacing:-.04em}
+.name svg{width:34px;height:34px}
+.hero{display:grid;grid-template-columns:1.36fr 1fr;gap:6%;align-items:center;padding:clamp(3rem,7vw,6rem) 0}
+.hero svg{width:100%;height:auto}
+.eyebrow{font:700 .76rem/1.4 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:0 0 1.4rem}
+h1,h2{font-weight:680;letter-spacing:-.045em;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(2.65rem,5.1vw,4.25rem);margin-bottom:1.25rem}
+h2{font-size:1.55rem;margin:2.35rem 0 .8rem}
+p{margin:.7rem 0;color:#385650}
+.lead{font-size:1.14rem;max-width:53ch}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;border-top:1px solid var(--rule);padding:2.4rem 0}
+.steps h2{margin:1rem 0 .7rem}
+aside{background:#e6efe7;padding:1.6rem 2rem;border-radius:16px;margin:0 0 3.5rem}
+aside h2{margin:0 0 .6rem}
+article{max-width:760px;margin:clamp(2.5rem,6vw,5rem) auto}
+footer{border-top:1px solid var(--rule);font-size:.9rem;padding:1.35rem 0 2.5rem}
+@media(max-width:760px){:root{font-size:16px}.hero,.steps{grid-template-columns:1fr;gap:1.8rem}.hero svg{max-width:410px;margin:auto}nav{gap:1rem}header,footer{gap:1rem}.steps h2{margin-top:.4rem}.steps .eyebrow{margin-bottom:.55rem}aside{padding:1.3rem}}
